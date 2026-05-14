@@ -1,0 +1,5 @@
+delivery_charge,	agent,	স্যার delivery cost জানতে চাচ্ছেন?
+delivery_charge,	customer,	আ, সিলেটে কতো টাকা পরবে? 
+delivery_charge,	agent,	150 taka স্যার
+delivery_charge,	customer,	express?
+delivery_charge,	agent,	এক্সপ্রেস এ 200 taka স্যার

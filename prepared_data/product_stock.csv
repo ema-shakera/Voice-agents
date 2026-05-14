@@ -1,0 +1,5 @@
+product_stock,	agent,	স্যার stock check করছি
+product_stock,	customer,	blue color available?
+product_stock,	agent,	আ, না স্যার,  out of stock
+product_stock,	customer,	কবে আসতে পারে?
+product_stock,	agent,	next week আসতে পারে । 

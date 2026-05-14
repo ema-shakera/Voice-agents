@@ -1,0 +1,5 @@
+order_status	agent	হ্যালো স্যার, কীভাবে help করতে পারি?
+2	order_status	customer	আমি আমার order টা track করতে চাই
+3	order_status	agent	জি স্যার, order ID টা বলবেন?
+4	order_status	customer	হ্যাঁ, BD10234
+5	order_status	agent	জি স্যার, আপনার orderটা in transit আছে

@@ -1,0 +1,5 @@
+306	double_payment	agent	sir আপনার দুইবার payment হয়ে গিয়েছে। 
+307	double_payment	customer	ওহ accidental হয়ে গেছে
+308	double_payment	agent	একটা কি refund করবো? 
+309	double_payment	customer	কবে পাবো?
+310	double_payment	agent	3 working days এর মধ্যে। 

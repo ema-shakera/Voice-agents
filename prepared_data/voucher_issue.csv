@@ -1,0 +1,5 @@
+voucher_issue, agent,	hello স্যার voucher issue?
+voucher_issue, customer,	হ্যা code apply হচ্ছে না
+voucher_issue, agent,	expired হতে পারে
+voucher_issue, customer,	আজকেই expire?
+voucher_issue, agent,	জি আজ last day ছিল

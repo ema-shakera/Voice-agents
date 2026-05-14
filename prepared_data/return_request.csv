@@ -1,0 +1,5 @@
+return_request,	agent,	স্যার return reason টা জানতে পারি?
+return_request,	customer,	size fit হচ্ছে  না
+return_request,	agent,	7 days return policy আছে স্যার
+return_request,	customer,	pickup হবে?
+return_request,	agent,	জি courier pickup করবে

@@ -1,0 +1,6 @@
+			
+346	slow_app	agent	sir app এ কী সমস্যা হচ্ছে?
+347	slow_app	customer	হ্যাঁ app lag করছে
+348	slow_app	agent	cache clear করেন
+349	slow_app	customer	okay now  it's working
+350	slow_app	agent	great

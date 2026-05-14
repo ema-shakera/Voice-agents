@@ -1,0 +1,5 @@
+order_confirmation,	agent,	স্যার order টা confirm হয়ে গেছে। 
+order_confirmation,	customer,	SMS পাই নাই তো 
+order_confirmation,	agent,	network delay হতে পারে স্যার। 
+order_confirmation,	customer,	email e ache?
+order_confirmation,	agent,	জি check করতে পারেন। 

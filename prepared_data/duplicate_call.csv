@@ -1,0 +1,6 @@
+	365	duplicate_call	customer			এই অভিযোগ টা নেয়া হয়েছে কিনা দেখেন
+366	duplicate_call	agent	জী sir same issue already logged
+367	duplicate_call	customer	আবার confirm করতে call দিলাম
+368	duplicate_call	agent	no problem sir
+369	duplicate_call	customer	thank you
+370	duplicate_call	agent	welcome sir

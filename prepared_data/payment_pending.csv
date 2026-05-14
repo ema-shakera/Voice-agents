@@ -1,0 +1,6 @@
+381	payment_pending	agent	sir আপনার payment টা pending আছে
+382	payment_pending	customer	already pay করছি
+383	payment_pending	agent	okay sir verify করছি
+384	payment_pending	customer	okay
+385	payment_pending	agent	হুম... confirmed now
+386	payment_pending	customer			thank you

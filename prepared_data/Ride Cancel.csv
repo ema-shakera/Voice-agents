@@ -1,0 +1,11 @@
+1	1	Ride Cancel	 agent	হ্যালো good afternoon কীভাবে help করতে পারি?
+2	1	Ride Cancel	গ্রাহক	 আমার ride cancel হয়ে গেছে এখন বৃষ্টির মধ্যে দাঁড়িয়ে আছি — এটা কেনো হলো?
+3	1	Ride Cancel	হেল্পলাইন	দুঃখিত স্যার আপনার booking ID টা বলুন
+4	1	Ride Cancel	গ্রাহক	RD৩৪৫৬৭। Driver accept করে cancel করল এটা কোনো কথা?
+5	1	Ride Cancel	হেল্পলাইন	হ্যাঁ দেখতে পাচ্ছি driver নিজে cancel করেছে। আমি আপনাকে এখনই একটা নতুন ride assign করছি
+6	1	Ride Cancel	গ্রাহক	কতক্ষণ লাগবে? আমার office-এ meeting আছে ৩০ মিনিটে
+7		Ride Cancel	হেল্পলাইন	আপনার area-তে ৩ জন driver available আছে maximum ৫ মিনিটে assign হবে
+8		Ride Cancel	গ্রাহক	এই ঝামেলাটার জন্য কি কোনো compensation পাব?
+9	 	Ride Cancel	হেল্পলাইন	অবশ্যই আপনার next ride-এ ৫০ টাকা discount করে দিচ্ছি
+10	  	Ride Cancel	গ্রাহক	শুধু ৫০ টাকা? ভাই এই বৃষ্টিতে দাঁড়িয়ে থাকার কষ্টটা বুঝছেন?
+				সরি স্যার
